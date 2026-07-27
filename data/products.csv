@@ -1,0 +1,26 @@
+sku,product_name,category,unit_cost,lead_time_days,current_stock,ordering_cost,holding_cost_rate,selling_price
+SKU001,Nước suối 500ml,Đồ gia dụng,187500.0,10,32,304000.0,0.19,238100.0
+SKU002,Sữa tươi 1L,Văn phòng phẩm,144800.0,9,47,221000.0,0.25,217200.0
+SKU003,Mì gói cao cấp,Hóa mỹ phẩm,24000.0,2,61,464000.0,0.15,32900.0
+SKU004,Gạo ST25 5kg,Văn phòng phẩm,341000.0,13,215,316000.0,0.2,436500.0
+SKU005,Dầu ăn 1L,Văn phòng phẩm,87600.0,9,292,347000.0,0.2,125300.0
+SKU006,Bột giặt 3kg,Thực phẩm khô,39000.0,9,98,393000.0,0.17,47200.0
+SKU007,Nước rửa chén 750ml,Hóa mỹ phẩm,219500.0,12,171,199000.0,0.23,338000.0
+SKU008,Dầu gội 650ml,Hóa mỹ phẩm,138800.0,4,359,362000.0,0.22,191500.0
+SKU009,Giấy vệ sinh 10 cuộn,Hóa mỹ phẩm,344300.0,2,213,339000.0,0.25,468200.0
+SKU010,Khăn giấy hộp,Văn phòng phẩm,167600.0,9,34,221000.0,0.19,263100.0
+SKU011,Bàn chải đánh răng,Đồ gia dụng,302100.0,4,226,480000.0,0.19,450100.0
+SKU012,Kem đánh răng 200g,Hóa mỹ phẩm,240700.0,4,100,360000.0,0.18,320100.0
+SKU013,Nồi cơm điện 1.8L,Văn phòng phẩm,162100.0,2,130,393000.0,0.18,231800.0
+SKU014,Chảo chống dính 26cm,Thực phẩm khô,12500.0,12,256,458000.0,0.23,17600.0
+SKU015,Bình giữ nhiệt 500ml,Đồ gia dụng,330200.0,6,4,369000.0,0.21,521700.0
+SKU016,Bút bi Thiên Long,Thực phẩm khô,200600.0,11,217,253000.0,0.16,308900.0
+SKU017,Vở học sinh 96 trang,Đồ gia dụng,139800.0,8,254,187000.0,0.19,209700.0
+SKU018,Máy tính Casio FX570,Văn phòng phẩm,13500.0,11,397,310000.0,0.19,19200.0
+SKU019,Ổ cắm điện đa năng,Đồ uống,87000.0,10,358,226000.0,0.25,124400.0
+SKU020,Đèn LED bàn học,Đồ gia dụng,90400.0,13,282,296000.0,0.26,143700.0
+SKU021,Cà phê hòa tan hộp,Thực phẩm khô,241700.0,8,392,459000.0,0.17,348000.0
+SKU022,Trà túi lọc 25 gói,Văn phòng phẩm,216600.0,10,206,264000.0,0.3,283700.0
+SKU023,Snack khoai tây,Đồ gia dụng,293000.0,9,14,193000.0,0.19,386800.0
+SKU024,Bánh quy bơ,Đồ uống,67300.0,13,345,275000.0,0.3,85500.0
+SKU025,Xúc xích tiệt trùng,Đồ uống,141700.0,3,41,467000.0,0.21,171500.0
